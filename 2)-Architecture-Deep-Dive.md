@@ -1,4 +1,4 @@
-### 2.1) High Level Architecture
+### 2.1 High Level Architecture
 
 ```
 ┌──────────────────────────────────────────────────────────┐
@@ -49,7 +49,7 @@
      Data Layer                         Data Layer
 ```
 
-### 2.2) Component Interaction Flow
+### 2.2 Component Interaction Flow
 
 ```
 User Query: "Who works in Engineering?"
