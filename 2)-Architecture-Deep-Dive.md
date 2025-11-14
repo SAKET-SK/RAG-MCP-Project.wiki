@@ -49,7 +49,7 @@
      Data Layer                         Data Layer
 ```
 
-### Component Interaction Flow
+### 2.2) Component Interaction Flow
 
 ```
 User Query: "Who works in Engineering?"
