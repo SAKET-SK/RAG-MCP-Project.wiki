@@ -39,7 +39,7 @@ pythonresponse = await orchestrator.process_query(
 )
 ```
 
-5.2 Database Server API
+### 5.2 Database Server API
 
 async get_employee(employee_id: int) -> Dict
 Get employee by ID.
@@ -70,7 +70,7 @@ python{
 }
 ```
 
-5.3 RAG Server API
+### 5.3 RAG Server API
 
 search_policies(query: str, use_cache: bool = True) -> Dict
 Search policy documents.
